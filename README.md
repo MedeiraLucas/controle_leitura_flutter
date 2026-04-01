@@ -52,7 +52,3 @@ O objetivo foi aplicar na prática os conceitos de Flutter e Dart, incluindo nav
 - ListView
 - TextEditingController
 - Organização em pastas (screens)
-
----
-
-## 📁 Estrutura do Projeto
